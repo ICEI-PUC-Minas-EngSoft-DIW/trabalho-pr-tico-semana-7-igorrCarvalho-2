@@ -4,8 +4,8 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Igor Costa Carvalho Campos Silva
+- Matricula: 767375
 
 ## Print do console do navegador
 
