@@ -9,7 +9,7 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Print do console do navegador
 
-<<  COLOQUE A IMAGEM AQUI >>
+![DESKTOP](public/images/JS_RESULTS.png)
 
 
 
